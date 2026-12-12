@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Android: removed Gradle 10 property syntax deprecation warnings and the ignored `package` attribute warning from the plugin's build files.
+
 ## [5.1.1] - 2026-10-03
 
 ### Fixed

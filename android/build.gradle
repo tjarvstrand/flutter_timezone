@@ -1,5 +1,5 @@
-group 'net.wolverinebeach.flutter_timezone'
-version '1.0-SNAPSHOT'
+group = 'net.wolverinebeach.flutter_timezone'
+version = '1.0-SNAPSHOT'
 
 buildscript {
     ext.kotlin_version = '1.7.10'
@@ -39,7 +39,7 @@ if (agpMajor < 9 || !builtInKotlinEnabled) {
 }
 
 android {
-    namespace 'net.wolverinebeach.flutter_timezone'
+    namespace = 'net.wolverinebeach.flutter_timezone'
     compileSdkVersion 35
 
     compileOptions {
